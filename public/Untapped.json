@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "title": "Partner Referrals",
+        "description": "Every candidate is referred by a trusted nonprofit or government workforce program — not a cold application.",
+        "icon": "FiHandshake"
+    },
+    {
+        "id": 2,
+        "title": "Automatic Compliance",
+        "description": "Conviction conflict screening ensures candidates match your role requirements. No manual legal checks needed.",
+        "icon": "FiShield"
+    },
+    {
+        "id": 3,
+        "title": "Candidate Context",
+        "description": "See training history, readiness scores, case manager notes, and program endorsements for every referral.",
+        "icon": "FiBookOpen"
+    },
+    {
+        "id": 4,
+        "title": "WOTC Support",
+        "description": "We identify eligible hires and help you file for tax credits up to $9,600 per qualified employee.",
+        "icon": "FiDollarSign"
+    }
+]

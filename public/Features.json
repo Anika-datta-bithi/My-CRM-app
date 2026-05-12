@@ -1,0 +1,78 @@
+{
+  "sectionTitle": "Features",
+  "buttonText": "See How Case Managers Use Untapped",
+  "features": [
+    {
+      "id": 1,
+      "icon": "FiUsers",
+      "title": "Centralized Client Records",
+      "description": "All client information, services, and interactions in one secure place"
+    },
+    {
+      "id": 2,
+      "icon": "FiTarget",
+      "title": "Custom Milestones",
+      "description": "Track enrollments, attendance, and program-specific goals"
+    },
+    {
+      "id": 3,
+      "icon": "FiMessageSquare",
+      "title": "Internal Notes",
+      "description": "Share case updates and coordinate across your team"
+    },
+    {
+      "id": 4,
+      "icon": "FiLink",
+      "title": "Automated Workflows",
+      "description": "Set automatic reminders and task assignments"
+    },
+    {
+      "id": 5,
+      "icon": "FiClock",
+      "title": "Service Timeline",
+      "description": "Visual timeline of all services, appointments, and touchpoints"
+    },
+    {
+      "id": 6,
+      "icon": "FiBarChart2",
+      "title": "Outcome Tracking",
+      "description": "Measure progress with metrics that matter to your programs"
+    },
+    {
+      "id": 7,
+      "icon": "FiCheckCircle",
+      "title": "Smart Case Assignment",
+      "description": "Auto-assign based on caseload and specialization"
+    },
+    {
+      "id": 8,
+      "icon": "FiBell",
+      "title": "AI Reminders",
+      "description": "Smart alerts for client check-ins and deadlines"
+    },
+    {
+      "id": 9,
+      "icon": "FiFileText",
+      "title": "Document Management",
+      "description": "Securely store assessments, forms, and client documents"
+    },
+    {
+      "id": 10,
+      "icon": "FiDatabase",
+      "title": "Custom Data Fields",
+      "description": "Capture specific data without rigid templates"
+    },
+    {
+      "id": 11,
+      "icon": "FiCalendar",
+      "title": "Task Management",
+      "description": "Never miss follow-ups or deadlines"
+    },
+    {
+      "id": 12,
+      "icon": "FiTrendingUp",
+      "title": "Real-Time Reporting",
+      "description": "Generate funder reports and dashboards instantly"
+    }
+  ]
+}
